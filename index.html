@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor &amp; Pine Coffee Co.</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <!-- ===== SECURITI-COOKIE-BANNER: paste the Securiti consent code here ===== -->
+  <script type="text/javascript" src="https://cdn-prod.securiti.ai/consent/auto_blocking/ed91c418-0537-4d55-90cb-bcb3c584dd65/7039cf16-d7bb-4af3-b0ab-7ce7daf821fd.js"></script>
+
+  <!-- After adding this script, call setConsentBannerParams({uuid: <unique id> }) to set unique ID for a customer.  -->
+  <script>
+  (function () {
+  	var s = document.createElement('script');
+  	s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
+  	s.setAttribute('data-tenant-uuid', 'ed91c418-0537-4d55-90cb-bcb3c584dd65');
+  	s.setAttribute('data-domain-uuid', '7039cf16-d7bb-4af3-b0ab-7ce7daf821fd');
+  	s.setAttribute('data-backend-url', 'https://app.securiti.ai');
+  	s.setAttribute('data-skip-css', 'false');
+  	s.defer = true;
+  	var parent_node = document.head || document.body;
+  	parent_node.appendChild(s);
+  })()
+  </script>
+  <!-- ===== END SECURITI-COOKIE-BANNER ===== -->
+
+  <!-- Site analytics -->
+  <script src="assets/js/analytics.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Harbor &amp; Pine</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Newsletter</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Small-batch coffee, roasted on the harbor.</h1>
+      <p>This is a fictional training site for the Data Privacy cohort. Nothing here is real, and no real data should ever be entered.</p>
+      <a class="btn" href="contact.html">Join the newsletter</a>
+    </section>
+
+    <section>
+      <h2>Watch us roast</h2>
+      <!-- Third-party embed: sets YouTube cookies. Used in Session 2 to discuss iframe blocking. -->
+      <div class="video">
+        <iframe width="560" height="315"
+          src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+          title="Sample video" frameborder="0"
+          allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section>
+      <h2>Questions?</h2>
+      <p>Our barista bot is online.</p>
+      <button class="btn secondary" id="chat-open">Chat with us</button>
+      <div id="chat-panel" hidden><p>Thanks! A barista will be with you shortly. (Not really. This is a training site.)</p></div>
+    </section>
+  </main>
+  <script src="assets/js/abtest.js"></script>
+  
+  <footer class="site-footer">
+    <p>&copy; Harbor &amp; Pine Coffee Co. (fictional)</p>
+    <p>
+      <a href="privacy.html">Privacy Notice</a> ·
+      <!-- Opens the Securiti cookie preference center once the banner is deployed -->
+      <button class="cookie-prefs linklike" onclick="if (typeof showConsentPreferencesPopup === 'function') { showConsentPreferencesPopup(); } else { alert('Cookie banner not deployed yet.'); }">Cookie Preferences</button>
+      · <a id="privacy-center-link" href="#">Privacy Center</a>
+    </p>
+  </footer>
+
+  <script src="assets/js/marketing-pixel.js"></script>
+  <script src="assets/js/chat-widget.js"></script>
+</body>
+</html>
