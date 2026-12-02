@@ -6,14 +6,12 @@
   <title>Harbor &amp; Pine Coffee Co.</title>
   <link rel="stylesheet" href="assets/css/site.css">
 
-  <!-- ===== SECURITI-COOKIE-BANNER: paste the Securiti consent code here ===== -->
- 
-  <!-- After adding this script, call setConsentBannerParams({uuid: <unique id> }) to set unique ID for a customer.  -->
- 
-  <!-- ===== END SECURITI-COOKIE-BANNER ===== -->
-
   <!-- Site analytics -->
   <script src="assets/js/analytics.js"></script>
+
+  <!-- ===== SECURITI-COOKIE-BANNER: paste the Securiti consent code here ===== -->
+
+  <!-- ===== END SECURITI-COOKIE-BANNER ===== -->
 </head>
 <body>
   <header class="site-header">
@@ -51,9 +49,27 @@
       <div id="chat-panel" hidden><p>Thanks! A barista will be with you shortly. (Not really. This is a training site.)</p></div>
     </section>
   </main>
-  <script src="assets/js/abtest.js"></script>
-  
 
+  <footer class="site-footer">
+    <p>&copy; Harbor &amp; Pine Coffee Co. (fictional)</p>
+    <p>
+      <a href="privacy.html">Privacy Notice</a> ·
+      <!-- Opens the Securiti cookie preference center once the banner is deployed -->
+      <button class="cmp-revoke-consent linklike" onclick="if (typeof showConsentPreferencesPopup === 'function') { showConsentPreferencesPopup(); } else { alert('Cookie banner not deployed yet.'); }">Cookie Preferences</button>
+      · <a id="privacy-center-link" href="#">Privacy Center</a>
+    </p>
+  </footer>
+
+  <!-- A/B test bucket. Assigns the visitor to a homepage variant. -->
+  <script>
+    (function () {
+      if (document.cookie.indexOf('hp_ab_variant=') === -1) {
+        var v = Math.random() < 0.5 ? 'A' : 'B';
+        var d = new Date(); d.setTime(d.getTime() + 30 * 864e5);
+        document.cookie = 'hp_ab_variant=' + v + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+      }
+    })();
+  </script>
 
   <script src="assets/js/marketing-pixel.js"></script>
   <script src="assets/js/chat-widget.js"></script>
