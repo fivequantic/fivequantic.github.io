@@ -6,12 +6,31 @@
   <title>Harbor &amp; Pine Coffee Co.</title>
   <link rel="stylesheet" href="assets/css/site.css">
 
+  <!-- ===== SECURITI-COOKIE-BANNER: paste the Securiti consent code here ===== -->
+
+<!-- After adding this script, call setConsentBannerParams({uuid: <unique id> }) to set unique ID for a customer.  -->
+<script>
+(function () {
+	var s = document.createElement('script');
+	s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
+	s.setAttribute('data-tenant-uuid', 'ed91c418-0537-4d55-90cb-bcb3c584dd65');
+	s.setAttribute('data-domain-uuid', 'b2ee8cd7-00ba-4f36-8bd1-49dd3ac5cf60');
+	s.setAttribute('data-backend-url', 'https://app.securiti.ai');
+	s.setAttribute('data-skip-css', 'false');
+	s.defer = true;
+	var parent_node = document.head || document.body;
+	parent_node.appendChild(s);
+})()
+</script>
+
+<!-- You may style the button by overriding class "cmp-revoke-consent" -->
+<button class="cmp-revoke-consent">Manage Cookie Preferences</button>
+
+  <!-- ===== END SECURITI-COOKIE-BANNER ===== -->
+
   <!-- Site analytics -->
   <script src="assets/js/analytics.js"></script>
 
-  <!-- ===== SECURITI-COOKIE-BANNER: paste the Securiti consent code here ===== -->
-
-  <!-- ===== END SECURITI-COOKIE-BANNER ===== -->
 </head>
 <body>
   <header class="site-header">
